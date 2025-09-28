@@ -1,10 +1,10 @@
 # Aula7ED.2
 ## Atividade 2
 
-2. Criar um projeto Java que implementa com a biblioteca Fila Genérica para simular um identificador de chamadas telefônicas enquanto o aparelho está fora da rede ou desligado. A aplicação deve ter uma classe no package controller, TelefoneController que tem os seguintes métodos:
+### 2. Criar um projeto Java que implementa com a biblioteca Fila Genérica para simular um identificador de chamadas telefônicas enquanto o aparelho está fora da rede ou desligado. A aplicação deve ter uma classe no package controller, TelefoneController que tem os seguintes métodos:
 
 - insereLigacao(Fila f, String numeroTelefone): void, que insere números de telefone em uma fila iniciada
-- 
+  
 - consultaLigacoes(Fila f):void, que desenfilera cada ligação realizada e exibe no console.
 Exibir uma exceção caso não haja ligação
 
