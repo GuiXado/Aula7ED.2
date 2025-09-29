@@ -1,8 +1,3 @@
-/**
- * com operações usando JOp�onPane que permita
-ao usuário inserir números e consultar as chamadas perdidas.
- */
-
 package view;
 
 import javax.swing.JOptionPane;
@@ -42,3 +37,4 @@ public class Principal {
 	}
 
 }
+
